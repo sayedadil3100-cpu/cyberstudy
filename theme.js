@@ -2,8 +2,8 @@
 (() => {
   const key='cyberstudy-theme-v1', root=document.documentElement;
   const media=window.matchMedia('(prefers-color-scheme: dark)');
-  const valid=v=>['dark','light','system'].includes(v)?v:'dark';
-  let preference='dark';
+  const valid=v=>['dark','light','system'].includes(v)?v:'light';
+  let preference='light';
   try { preference=valid(localStorage.getItem(key)); } catch {}
   function apply(){
     const theme=preference==='system'?(media.matches?'dark':'light'):preference;

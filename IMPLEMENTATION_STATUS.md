@@ -1,5 +1,13 @@
 # CyberStudy 2.0 implementation status
 
+## Current increment — 12 November 2026
+
+See [CATALOG_UPDATE.md](CATALOG_UPDATE.md) for the detailed record. The learning catalog now has search, topic/type filters, 24 activities, four suggested paths, six new original lessons and local lesson notes/completion. Original question/chapter/role data remains unchanged. All six automated suites pass. Browser visual QA is blocked by local preview connectivity; publication status must be checked separately.
+
+The earlier 2.1.1 increment also expanded all seven role guides and brought the resource/lab counts to 11 and six respectively. These supersede the smaller initial counts below. Hosted terminals, accounts, cloud sync, AI tutoring and app-store builds remain future work.
+
+## Historical initial roadmap snapshot
+
 Status date: 2026-11-06
 
 | Step | Roadmap item | Status | Evidence or blocker |

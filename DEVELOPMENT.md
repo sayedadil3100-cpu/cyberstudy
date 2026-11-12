@@ -1,5 +1,7 @@
 # CyberStudy development handoff — 6 November 2026
 
+> Latest update: see [CATALOG_UPDATE.md](CATALOG_UPDATE.md), dated 12 November 2026, for the new learning catalog, original lessons and current verification limits. The record below describes the earlier increment.
+
 ## Baseline and preservation
 
 Repository: https://github.com/sayedadil3100-cpu/cyberstudy
